@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="skill_match_gui/skill_match_gui.vcxproj" Id="872d7158-5055-49f8-b45e-bb04aae6dc1f" />
+</Solution>
